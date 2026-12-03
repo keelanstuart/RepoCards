@@ -1,0 +1,9 @@
+{
+  "profiles": {
+    "RepoCards": {
+      "commandName": "Project",
+      "commandLineArgs": "sfxPackager.repocard",
+      "workingDirectory": "d:\\proj\\sfxPackager"
+    }
+  }
+}

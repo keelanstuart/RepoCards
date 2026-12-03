@@ -1,0 +1,21 @@
+{
+  "name": "RepoCards",
+  "tagline": "It made THIS.",
+  "glyph": "i",
+  "glyphFontFamily": "Webdings",
+  "glyphFontSize": 48,
+  "glyphWeight": "380",
+  "glyphColor": "#FFFFFF",
+  "glyphAsPath": true,
+  "screenshots": ["Screenie.png"],
+  "background": "#FFFFFF",
+  "foreground": "#000000",
+  "accent": "#D0D0D0",
+  "accent2": "#A0A0A0",
+  "holdSeconds": 4,
+  "transitionSeconds": 0.8,
+  "fit": "contain",
+  "animation": "slide",
+  "borderWidth": 6,
+  "output": "RepoCards.RepoCard.svg"
+}
